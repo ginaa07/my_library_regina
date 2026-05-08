@@ -1,7 +1,7 @@
 name: my_button_regina
 description: "A new Flutter package project."
 version: 0.0.1
-homepage:
+homepage: https://github.com/ginaa07/my_library_regina
 
 environment:
   sdk: ^3.9.2
