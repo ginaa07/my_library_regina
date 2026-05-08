@@ -14,4 +14,25 @@ class CustomButton extends StatelessWidget {
     required this.borderRadiusTanger,
   });
 
- 
+  @override
+  Widget build(BuildContext context) {
+    return ElevatedButton(
+      style: ElevatedButton.styleFrom(
+        backgroundColor: color,
+        padding: const EdgeInsets.symmetric(
+            horizontal: 24, vertical: 12),
+        shape: RoundedRectangleBorder(
+          borderRadius: borderRadiusTanger,
+        ),
+      ),
+      onPressed: onPressed,
+      child: Text(
+        label,
+        style: const TextStyle(
+          color: Colors.white,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    );
+  }
+}
